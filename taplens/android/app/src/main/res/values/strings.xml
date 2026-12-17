@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="accessibility_service_description">Captures only the selected frame when you tap Send to translate screen text. No continuous recording.</string>
+</resources>
